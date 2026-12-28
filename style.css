@@ -10,8 +10,8 @@ a:hover,summary:hover{color:#84baff}
 .logo{margin-right:auto;color:white;font-size:26px;font-weight:700;letter-spacing:-1px;gap:9px}
 .logo svg{width:36px}
 .button,.secondary{justify-content:center;padding:0 26px;height:54px;border-radius:10px;font:bold 16px Arial;color:white;cursor:pointer}
-.button{gap:14px;border:1px solid #528fff;background:linear-gradient(#367fff,#175dee);box-shadow:0 6px 26px #005cff30}
-.button:hover{color:white;filter:brightness(1.13)}
+.button{gap:14px;border:1px solid #528fff;background:linear-gradient(#2265dc,#104fc5);box-shadow:0 6px 26px #005cff30}
+.button:hover{color:white;background:#185acb}
 .button span{font-size:23px;font-weight:400}
 nav .button{height:42px;font-size:14px;padding:0 18px;gap:9px}
 nav .button span{font-size:18px;transform:rotate(-45deg)}
@@ -44,7 +44,7 @@ article h2{font-size:23px}
 strong{font-size:60px;letter-spacing:-.05em;margin-right:6px}
 label,input,form small{display:block}
 label{margin:18px 0 5px}
-input{width:100%;background:#060d1d;color:white;padding:12px;border-radius:8px;font:inherit;border:1px solid #516385}
+input{width:100%;background:#060d1d;color:white;padding:12px;border-radius:8px;font:inherit;border:1px solid #637797}
 [aria-invalid=true]{border-color:#ff9797}
 input+small{color:#ffaaaa}
 button{margin-top:22px;width:100%}
@@ -78,3 +78,5 @@ h1{font-size:min(13vw,68px);margin:20px 0}
 article{padding:26px}
 }
 @media(max-width:350px){.actions{flex-direction:column}.actions a{width:100%}}
+:focus-visible{outline:3px solid #96d4ff;outline-offset:4px}
+#signup{scroll-margin-top:24px}

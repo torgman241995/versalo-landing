@@ -4,6 +4,10 @@ Static landing page for a fictional Shopify translation product. No build step o
 
 Run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root and open http://127.0.0.1:8000/ in a browser.
 
+## Demo limits
+
+Validation trims both fields and rejects control characters. Names allow 1–100 Unicode code points. Email uses browser email syntax with a dotted domain, up to 254 characters total and 64 before @. Overlong entries show errors instead of being truncated. Editing after success enables another submission.
+
 ## Validate
 
 - At 390px and desktop widths, check that the page fits horizontally and the CTA reaches the form.

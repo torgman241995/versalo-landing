@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'none'">
+<link rel="icon" href="icon.svg">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Versalo — One-click Shopify translation in 30 languages</title>
 <meta name="description" content="Translate your Shopify storefront into 30 languages in one click. Keep product pages in sync and reach new markets with Versalo for $19 a month.">
@@ -25,7 +27,7 @@
 <main>
 <section class="hero">
 <div class="pitch">
-<div class="tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#98ce56" d="M4 7h16l2 15H2z"/><path fill="none" stroke="#98ce56" stroke-width="2" d="M8 7V6a4 4 0 0 1 8 0v1"/><path stroke="#071022" fill="none" stroke-width="2" d="M8 11a4 4 0 0 0 8 0"/></svg>Built for Shopify</div>
+<div class="tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#98ce56" d="M4 7h16l2 15H2z"/><path fill="none" stroke="#98ce56" stroke-width="2" d="M8 7V6a4 4 0 0 1 8 0v1"/><path stroke="#071022" fill="none" stroke-width="2" d="M8 11a4 4 0 0 0 8 0"/></svg>For Shopify stores</div>
 <h1>Sell in <em>30 languages</em> by Friday</h1>
 <p>Translate your Shopify store into 30 languages in one click. Give shoppers a local experience, from product page to checkout.</p>
 <div class="actions"><a class="button" href="#signup">Get started <span aria-hidden="true">→</span></a><a class="secondary" href="#pricing">View pricing</a></div>
@@ -42,18 +44,18 @@
 </div>
 </section>
 <section id="benefits" aria-label="Benefits">
-<article><svg viewBox="0 0 24 24"><path d="M14 2 3 14h8l-1 8 11-13h-8z"/></svg><h2>Launch in one click</h2><p>Turn your entire catalog into 30 local storefronts. Skip the spreadsheets and publish your first collection today.</p></article>
+<article><svg viewBox="0 0 24 24"><path d="M14 2 3 14h8l-1 8 11-13h-8z"/></svg><h2>Launch in one click</h2><p>Translate your entire catalog into 30 languages. Skip the spreadsheets and publish your first collection today.</p></article>
 <article><svg viewBox="0 0 24 24"><path d="M20 10a8 8 0 0 0-15-2L3 10m0-6v6h6m-5 4a8 8 0 0 0 15 2l2-2m0 6v-6h-6"/></svg><h2>Stay in sync</h2><p>Change a size guide or add a seasonal drop in Shopify. Versalo updates every language as you edit.</p></article>
 <article><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 12l3-3 2 2 3-4"/></svg><h2>Get found globally</h2><p>Give each market its own translated titles and descriptions so shoppers can find you in the words they search for.</p></article>
 </section>
 <section id="pricing">
 <div><small>PRICING</small><h2>Starter</h2><strong>$19</strong>/month<p>One Shopify store. All 30 languages.<br>Automatic updates and multilingual SEO included.</p></div>
-<form id="signup" novalidate autocomplete="off">
+<form id="signup" method="dialog" novalidate autocomplete="off">
 <h2>Get started with Versalo</h2>
-<label for="name">Name</label><input id="name" required aria-describedby="nameError"><small id="nameError"></small>
-<label for="email">Email</label><input id="email" type="email" required aria-describedby="emailError"><small id="emailError"></small>
-<button class="button" disabled>Get started <span aria-hidden="true">→</span></button>
-<p role="status"></p>
+<label for="name">Name</label><input id="name" name="name" type="text" spellcheck="false" required aria-describedby="nameError"><small id="nameError"></small>
+<label for="email">Email</label><input id="email" name="email" spellcheck="false" type="email" required aria-describedby="emailError"><small id="emailError"></small>
+<button type="submit" class="button" disabled>Get started <span aria-hidden="true">→</span></button>
+<p role="status" aria-atomic="true"></p>
 <small>Demo signup. Your details are never sent or saved.</small>
 </form>
 </section>
